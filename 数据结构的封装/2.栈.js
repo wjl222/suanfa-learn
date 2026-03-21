@@ -1,6 +1,6 @@
 class Queue {
   constructor() {
-    this.items = []
+    this.items = [] 
   }
   // 入队
   enqueue(item) {
