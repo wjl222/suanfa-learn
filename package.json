@@ -1,0 +1,29 @@
+{
+  "name": "suanfa-learn",
+  "version": "1.0.0",
+  "description": "",
+  "main": "1.二分查找.js",
+  "scripts": {
+    "build": "rollup -c",
+    "dev": "npm run build && (rollup -c -w & nodemon dist/index.cjs.js)"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wjl222/suanfa-learn.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/wjl222/suanfa-learn/issues"
+  },
+  "homepage": "https://github.com/wjl222/suanfa-learn#readme",
+  "devDependencies": {
+    "@babel/core": "^7.29.0",
+    "@babel/preset-env": "^7.29.2",
+    "@rollup/plugin-babel": "^7.0.0",
+    "@rollup/plugin-commonjs": "^29.0.2",
+    "@rollup/plugin-node-resolve": "^16.0.3",
+    "nodemon": "^3.1.14",
+    "rollup": "^4.60.1"
+  }
+}
